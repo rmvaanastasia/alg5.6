@@ -1,0 +1,8 @@
+C:\Users\Asus\OneDrive\Desktop\lab56\Binary_tree\bin\Debug\Binary_tree.exe.config
+C:\Users\Asus\OneDrive\Desktop\lab56\Binary_tree\bin\Debug\Binary_tree.exe
+C:\Users\Asus\OneDrive\Desktop\lab56\Binary_tree\bin\Debug\Binary_tree.pdb
+C:\Users\Asus\OneDrive\Desktop\lab56\Binary_tree\obj\Debug\Binary_tree.csproj.AssemblyReference.cache
+C:\Users\Asus\OneDrive\Desktop\lab56\Binary_tree\obj\Debug\Binary_tree.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\Desktop\lab56\Binary_tree\obj\Debug\Binary_tree.exe
+C:\Users\Asus\OneDrive\Desktop\lab56\Binary_tree\obj\Debug\Binary_tree.pdb
+C:\Users\Asus\OneDrive\Desktop\lab56\Binary_tree\obj\Debug\Binary_tree.exe.config

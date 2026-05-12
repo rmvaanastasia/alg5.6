@@ -1,0 +1,8 @@
+C:\Users\Asus\OneDrive\Desktop\євр\lab56\Earl\bin\Debug\Earl.exe.config
+C:\Users\Asus\OneDrive\Desktop\євр\lab56\Earl\bin\Debug\Earl.exe
+C:\Users\Asus\OneDrive\Desktop\євр\lab56\Earl\bin\Debug\Earl.pdb
+C:\Users\Asus\OneDrive\Desktop\євр\lab56\Earl\obj\Debug\Earl.csproj.AssemblyReference.cache
+C:\Users\Asus\OneDrive\Desktop\євр\lab56\Earl\obj\Debug\Earl.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\Desktop\євр\lab56\Earl\obj\Debug\Earl.exe
+C:\Users\Asus\OneDrive\Desktop\євр\lab56\Earl\obj\Debug\Earl.pdb
+C:\Users\Asus\OneDrive\Desktop\євр\lab56\Earl\obj\Debug\Earl.exe.config
